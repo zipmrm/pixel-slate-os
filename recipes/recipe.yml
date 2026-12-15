@@ -37,4 +37,3 @@ modules:
         - slate-pen-stabilizer.service
         - iio-sensor-proxy.service
 
-  - type: signing
