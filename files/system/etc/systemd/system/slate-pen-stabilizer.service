@@ -1,0 +1,12 @@
+[Unit]
+Description=Pixel Slate Compiled C Stylus Stabilizer
+After=systemd-udevd.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/slate-pen-stabilizer
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
