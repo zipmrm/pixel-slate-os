@@ -11,16 +11,14 @@ modules:
       - maliit-keyboard
       - gcc
       - kernel-headers
-    remove:
-      - firefox
-      - firefox-langpacks
 
   - type: default-flatpaks
-    notify: false
-    system:
-      install:
-        - com.github.flxzt.rnote
-        - org.kde.krita
+    configurations:
+      - notify: false
+        scope: system
+        install:
+          - com.github.flxzt.rnote
+          - org.kde.krita
 
   - type: files
     files:
@@ -36,4 +34,3 @@ modules:
       enabled:
         - slate-pen-stabilizer.service
         - iio-sensor-proxy.service
-
