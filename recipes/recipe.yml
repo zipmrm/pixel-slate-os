@@ -28,6 +28,7 @@ modules:
   - type: script
     scripts:
       - build-pen-stabilizer.sh
+      - build-camera.sh
 
   - type: systemd
     system:
